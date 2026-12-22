@@ -1,27 +1,14 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
 
-int main() {
-    int n, sum = 0;
+int main(){
 
-    cout << "Enter array size: ";
-    cin >> n;
-
-    int arr[100];
-
-    if (n <= 0 || n > 100) {
-        cout << "Invalid array size";
-        return 0;
+    int i;
+    for(i=1; i <= 10; i++){
+        if(i ==5){
+            break;
+        }
+        cout<<i<<endl;
     }
-
-    cout << "Enter array elements: ";
-
-    for (int i = 0; i < n; i++) {
-        cin >> arr[i];
-        sum += arr[i];
-    }
-
-    cout << "Sum of array elements = " << sum;
-
     return 0;
 }
