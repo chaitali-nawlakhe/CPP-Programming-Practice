@@ -12,10 +12,10 @@ int main() {
     }
     else if (num < 0) {
         cout << "Negative Number";
-    }
+    }  
+
     else {
         cout << "Zero";
     }
-
     return 0;
 }
